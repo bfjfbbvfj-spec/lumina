@@ -23,7 +23,7 @@ sudo dnf install -y makeself
 
 ### 方式二：直接运行
 
-git clone https://github.com/yourusername/lumina.git
+git clone https://github.com/bfjfbbvfj-spec/lumina.git
 cd lumina
 sudo ./lumina.sh
 
